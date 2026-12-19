@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category Placeholders</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0D1117;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .placeholder-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .placeholder-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .placeholder-card.android {
+            background: linear-gradient(135deg, #3DDC84 0%, #A4C639 100%);
+        }
+        .placeholder-card.ai {
+            background: linear-gradient(135deg, #667EEA 0%, #764BA2 100%);
+        }
+        .placeholder-card.windows {
+            background: linear-gradient(135deg, #0078D4 0%, #00BCF2 100%);
+        }
+        .placeholder-card.dev {
+            background: linear-gradient(135deg, #F7931E 0%, #2D2D2D 100%);
+        }
+        .placeholder-card.other {
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+        }
+        .placeholder-card.about {
+            background: linear-gradient(135deg, #9B59B6 0%, #E74C3C 100%);
+        }
+        h2 {
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Category Placeholder Images</h1>
+        <p>These are simple SVG placeholders for the GitHub Pages website categories.</p>
+        
+        <div class="placeholder-grid">
+            <div class="placeholder-card android">
+                <h2>Android & Mobile Modding</h2>
+                <p>278 Projects</p>
+            </div>
+            <div class="placeholder-card ai">
+                <h2>AI & LLM Tools</h2>
+                <p>58 Projects</p>
+            </div>
+            <div class="placeholder-card windows">
+                <h2>Windows & Productivity</h2>
+                <p>39 Projects</p>
+            </div>
+            <div class="placeholder-card dev">
+                <h2>Development & Programming</h2>
+                <p>33 Projects</p>
+            </div>
+            <div class="placeholder-card other">
+                <h2>Other Explorations</h2>
+                <p>80 Projects</p>
+            </div>
+            <div class="placeholder-card about">
+                <h2>Tech Journey</h2>
+                <p>From EEE to Android Modding</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

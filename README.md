@@ -1,71 +1,44 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hey%2C+I'm+Sampath!;Electrical+Engineering+Student;Android+Modder;Open+Source+Explorer" alt="Typing SVG" />
-</p>
+# Your Awesome Tech Collection
 
-<p align="center">
-  <img src="solarsystem.svg" alt="Solar System of Me" width="400" />
-</p>
+> A curated collection of 500+ GitHub repositories you've starred, organized and presented in a clean, modern interface.
 
-<p align="center">
-  <i>"I build and break things to understand the systems underneath."</i>
-</p>
+## Overview
 
----
+Dive into carefully categorized repositories across different tech domains. Each category showcases projects that align with your interests and expertise.
 
-### 🚀 About Me
+## Featured Categories
 
-I am a final year **Electrical Engineering** student at Chalapathi Institute of Engineering and Technology. On the software side, I'm deeply into **Android Internals**, **Custom ROMs**, and **System Modding**. I specialize in making things work that shouldn't—like rooting the latest devices while keeping security integrity intact.
+### Android & Mobile Modding (278 repos)
+Your passion for Android systems shines through with extensive work on custom ROMs, rooting, and system-level customization.
 
-- 📍 **Location:** Hyderabad, India
-- 🎓 **Education:** B.Tech Electrical & Electronics Engineering
-- ⚡ **Focus:** Power Systems, Android Modding, Linux, and Automation
+#### Key Areas:
+- **Custom ROMs & KernelSU**: Projects for Android system modification
+- **Bootloader & Recovery**: Tools for device unlocking and custom recoveries
+- **Smart Grids & Power Systems**: Electrical engineering projects
+- **Embedded Systems**: IoT and low-level hardware projects
 
----
+### AI & LLM Tools (58 repos)
+Projects focused on artificial intelligence, machine learning, and language models.
 
-### 🛠️ Tech Stack & Expertise
+### Windows & Productivity (39 repos)
+Windows system tools, launchers, and productivity enhancers.
 
-#### **Systems & Modding**
-`Android Rooting` `KernelSU` `Magisk` `Bootloader Unlocking` `TWRP/OrangeFox` `Custom ROMs` `Linux Internals` `Termux`
+### Development & Programming (33 repos)
+Core development tools, frameworks, and programming resources.
 
-#### **Engineering & Web**
-`Smart Grids` `Renewable Energy` `Python` `HTML/CSS` `Git & GitHub` `Automation (n8n/Telegram Bots)`
+### Other Explorations (80 repos)
+Diverse projects that don't fit neatly into the main categories but represent your curiosity-driven learning.
 
----
+## Why This Collection Matters
 
-### 📂 Featured Projects
+This organized repository showcase reflects your technical journey — from Electrical Engineering student to Android Modding expert, AI enthusiast, and open-source contributor. Each starred project represents hours of learning, experimentation, and skill development.
 
-- **[Tele-size](https://github.com/Sampath2417k/Tele-size)** - Turns Telegram cloud into a browsable local-like storage layer.
-- **[rom-search](https://github.com/Sampath2417k/rom-search)** - Multi-platform custom ROM search engine (XDA, Reddit, Telegram).
-- **[QS-Background-Heder-images](https://github.com/Sampath2417k/QS-Background-Heder-images)** - Assets and tools for deep Android UI customization.
-- **[PassForge](https://github.com/Sampath2417k/PassForge)** - Secure CLI password generator.
+## Get Involved
 
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sampath2417k&theme=tokyonight" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sampath2417k&theme=tokyonight" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sampath2417k&theme=tokyonight" width="48%" />
-</p>
+1. **Explore the Projects**: Click on any category to discover specific repositories
+2. **Connect**: Many of these projects have corresponding GitHub accounts or contact information
+3. **Learn**: Read the project descriptions to understand the technologies and concepts involved
 
 ---
 
-### 📬 Connect With Me
-
-<p align="center">
-  <a href="https://Sampath2417k.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-  <a href="https://github.com/Sampath2417k"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:sampath2417k@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sampath2417k&color=58A6FF&style=flat" alt="Profile views" />
-</p>
-
----
-
-> 💡 **Fun Fact:** I've probably flashed more custom ROMs than I've had hot meals. I don't just use tech; I audit it.
+*<small>Generated on December 19, 2026</small>*
