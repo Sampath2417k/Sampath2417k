@@ -5,217 +5,129 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sampath2417k GitHub Stars - 500 Starred Repositories</title>
     <style>
-        :root {
-            --bg: #0a0a0a;
-            --card: #141414;
-            --text: #e8e8e8;
-            --muted: #888888;
-            --accent: #2d9cdb;
-            --border: #2a2a2a;
-            --repo-bg: #1a1a1a;
-        }
-        
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        html { scroll-behavior: smooth; }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-            min-height: 100vh;
-        }
-        
-        header {
-            padding: 3rem 1rem 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.03em;
-        }
-        
-        header p {
-            color: var(--muted);
-            font-size: 1.1rem;
-        }
-        
-        .search-wrap {
-            max-width: 1000px;
-            margin: 0 auto 2rem;
-            padding: 0 1rem;
-        }
-        
-        #search {
-            width: 100%;
-            padding: 1rem 1.25rem;
-            font-size: 1rem;
-            background: var(--card);
-            border: 1px solid var(--border);
-            color: var(--text);
-            border-radius: 8px;
-            outline: none;
-            font-family: inherit;
-        }
-        
-        #search:focus {
-            border-color: var(--accent);
-        }
-        
-        nav {
-            max-width: 1000px;
-            margin: 0 auto 1rem;
-            padding: 0 1rem;
-            display: flex;
-            gap: 0.5rem;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-        
-        nav span {
-            padding: 0.5rem 1rem;
-            background: var(--card);
-            border: 1px solid var(--border);
-            color: var(--text);
-            border-radius: 20px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            transition: all 0.2s;
-            white-space: nowrap;
-        }
-        
-        nav span:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-        }
-        
-        nav span.active {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: #fff;
-        }
-        
-        main {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 1rem 3rem;
-        }
-        
-        .section {
-            margin-bottom: 3rem;
-        }
-        
-        .cat-title {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 1px solid var(--border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .cat-title .count {
-            color: var(--muted);
-            font-weight: normal;
-            font-size: 0.9rem;
-        }
-        
-        .repo-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-        
-        .repo-card {
-            background: var(--repo-bg);
-            border-radius: 12px;
-            padding: 1.5rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-            border: 1px solid var(--border);
-        }
-        
-        .repo-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-        }
-        
-        .repo-preview {
-            text-decoration: none;
-            color: inherit;
-        }
-        
-        .repo-name {
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            display: block;
-        }
-        
-        .repo-desc {
-            color: var(--muted);
-            font-size: 0.875rem;
-            line-height: 1.4;
-            margin-bottom: 1rem;
-            min-height: 3.5rem;
-        }
-        
-        .repo-meta {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-            color: var(--muted);
-            font-size: 0.8rem;
-        }
-        
-        .repo-lang {
-            white-space: nowrap;
-        }
-        
-        .repo-stars {
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-        }
-        
-        .repo-stars i {
-            font-size: 0.85rem;
-        }
-        
-        .no-repos {
-            color: var(--muted);
-            padding: 3rem;
-            text-align: center;
-        }
-        
-        /* Scroll reveal */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-        }
-        
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        
-        /* Counter animation */
-        .counter {
-            font-weight: bold;
-            color: var(--accent);
-        }
-    </style>
+    /* Hero section */
+    .hero-section {
+        padding: 4rem 1rem 2rem;
+        max-width: 1000px;
+        margin: 0 auto 2rem;
+        text-align: center;
+    }
+    
+    .hero-content {
+        background: var(--card);
+        padding: 2rem;
+        border-radius: 16px;
+        border: 1px solid var(--border);
+        backdrop-filter: blur(10px);
+    }
+    
+    .hero-content h1 {
+        font-size: 3rem;
+        background: linear-gradient(135deg, var(--text) 0%, var(--muted) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1rem;
+        letter-spacing: -0.03em;
+    }
+    
+    .hero-content .accent {
+        color: var(--accent);
+    }
+    
+    .hero-content p {
+        color: var(--muted);
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-stats {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+    }
+    
+    .stat-item {
+        color: var(--muted);
+        font-size: 0.9rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+        font-weight: bold;
+        color: var(--accent);
+        display: block;
+    }
+    
+    .stat-label {
+        text-transform: uppercase;
+        font-size: 0.75rem;
+    }
+
+    /* Enhanced search */
+    #search {
+        font-size: 1rem;
+    }
+
+    /* Enhanced repo cards */
+    .repo-card {
+        border: none;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .repo-card:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(45, 156, 219, 0.1);
+    }
+    
+    .repo-card:active {
+        transform: translateY(-4px) scale(1.01);
+    }
+    
+    .repo-preview {
+        transition: transform 0.2s;
+    }
+    
+    .repo-card:hover .repo-preview {
+        transform: translateY(-4px);
+    }
+    
+    /* Section dividers */
+    .section {
+        margin-bottom: 4rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--border);
+    }
+    
+    .cat-title {
+        font-size: 1.75rem;
+    }
+    
+    /* Improved no-repos message */
+    .no-repos {
+        padding: 4rem 2rem;
+        text-align: center;
+        color: var(--muted);
+    }
+</style>>
 </head>
-<body>
+<body>    <div class="hero-section">
+        <div class="hero-content">
+            <h1>Sampath2417k<br><span class="accent">GitHub Stars</span></h1>
+            <p class="hero-desc">500 Curated Starred Repositories</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="total-repos">500</div>
+                    <div class="stat-label">Repositories</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="categories">5</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+            </div>
+        </div>
+    </div>
     <header>
         <h1>Sampath2417k GitHub Stars</h1>
         <p>500 Starred Repositories • Categorized & Searchable</p>
