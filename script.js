@@ -4004,13 +4004,12 @@ const REPOS = [
 
 // DOM Elements
 const repoGrid = document.getElementById('repoGrid');
-const categoryChips = document.querySelectorAll('.chip');
-const searchInput = document.getElementById('searchInput');
+const searchInput = document.getElementById('search');
 
 // Render repository cards
 function renderRepos(reposToRender) {
     if (!reposToRender || reposToRender.length === 0) {
-        repoGrid.innerHTML = '<p style="color: var(--muted); padding: 3rem; text-align: center;">No repositories found matching your criteria.</p>';
+        repoGrid.innerHTML = '<p class="no-repos">No repositories found.</p>';
         return;
     }
     
@@ -4021,48 +4020,48 @@ function renderRepoCard(r) {
     const escapedName = r.name.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;');
     const escapedDesc = r.description.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;');
     const escapedLang = r.language ? r.language.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;') : 'N/A';
-    const escapedCat = r.category.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;');
     
-    return `<article class="repo-card" data-category="${escapedCat}">
-        <div class="repo-preview">
-            <a href="${r.url}" target="_blank" class="repo-link">
-                <h3 class="repo-name" title="${escapedName}">${escapedName}</h3>
-                <p class="repo-desc">${escapedDesc.substring(0, 150)}${r.description.length > 150 ? '...' : ''}</p>
-                <div class="repo-meta">
-                    <span class="repo-lang">${escapedLang}</span>
-                    <span class="repo-stars"><i class="fas fa-star"></i> ${r.stars:,}</span>
-                </div>
-            </a>
-        </div>
-    </article>`;
+    return `<article class="repo-card">
+    <div class="repo-preview">
+        <a href="${r.url}" target="_blank" class="repo-link">
+            <h3 class="repo-name" title="${escapedName}">${escapedName}</h3>
+            <p class="repo-desc">${escapedDesc.substring(0, 150)}${r.description.length > 150 ? '...' : ''}</p>
+            <div class="repo-meta">
+                <span class="repo-lang">${escapedLang}</span>
+                <span class="repo-stars"><i class="fas fa-star"></i> ${r.stars:,}</span>
+            </div>
+        </a>
+    </div>
+</article>`;
 }
 
-// Initialize with all repos
-let filteredRepos = [...REPOS];
-renderRepos(filteredRepos);
+// Initialize with all repos - no category filtering
+let allRepos = [...REPOS];
+renderRepos(allRepos);
 
-// Category chip filtering
-categoryChips.forEach(chip => {
-    chip.addEventListener('click', function() {
-        categoryChips.forEach(c => c.classList.remove('active'));
-        this.classList.add('active');
-        const cat = this.getAttribute('data-cat');
-        
-        if (cat === 'all') {
-            filteredRepos = [...REPOS];
-        } else {
-            filteredRepos = REPOS.filter(r => r.category === cat || (cat === 'Other' && r.category === 'Other'));
+// Reveal on scroll
+const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
         }
-        renderRepos(filteredRepos);
     });
+}, observerOptions);
+
+document.querySelectorAll('.repo-card').forEach((el, i) => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(30px)';
+    el.style.transition = 'opacity 0.4s ease ' + (i * 0.05) + 's, transform 0.4s ease ' + (i * 0.05) + 's';
+    observer.observe(el);
 });
 
-// Search functionality
+// Search functionality only
 searchInput.addEventListener('input', (e) => {
     const term = e.target.value.toLowerCase().trim();
     
     if (!term) {
-        renderRepos(filteredRepos);
+        renderRepos(allRepos);
         return;
     }
     
@@ -4070,29 +4069,10 @@ searchInput.addEventListener('input', (e) => {
         const nameMatch = r.name.toLowerCase().includes(term);
         const descMatch = r.description.toLowerCase().includes(term);
         const langMatch = r.language ? r.language.toLowerCase().includes(term) : false;
-        const catMatch = r.category.toLowerCase().includes(term);
-        return nameMatch || descMatch || langMatch || catMatch;
+        return nameMatch || descMatch || langMatch;
     });
     
     renderRepos(matches);
-});
-
-// Reveal on scroll
-const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-        }
-    });
-}, observerOptions);
-
-document.querySelectorAll('.section').forEach(section => {
-    section.style.opacity = '0';
-    section.style.transform = 'translateY(30px)';
-    section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(section);
 });
 
 // Counter animation
@@ -4117,14 +4097,6 @@ function animateCounter(element, target) {
 
 // Initialize on load
 document.addEventListener('DOMContentLoaded', () => {
-    // Set initial opacity for reveal
-    document.querySelectorAll('.repo-card').forEach((el, i) => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'opacity 0.4s ease ' + (i * 0.05) + 's, transform 0.4s ease ' + (i * 0.05) + 's';
-    });
-    
-    // Animate counters after a brief delay
     setTimeout(() => {
         const statPill = document.querySelector('.stat-pill span');
         if (statPill) {
@@ -4133,30 +4105,3 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }, 300);
 });
-
-// Performance monitoring
-function logPerformance() {
-    if ('performance' in window) {
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                const perfData = performance.getEntriesByType('navigation')[0];
-                console.log('Page load time:', perfData.loadEventEnd - perfData.loadEventStart, 'ms');
-            }, 0);
-        });
-    }
-}
-
-// Error handling
-function initErrorHandling() {
-    window.addEventListener('error', (e) => {
-        console.error('Application error:', e.error);
-    });
-    
-    window.addEventListener('unhandledrejection', (e) => {
-        console.error('Unhandled promise rejection:', e.reason);
-    });
-}
-
-// Initialize everything
-logPerformance();
-initErrorHandling();
