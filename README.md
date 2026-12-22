@@ -1,44 +1,28 @@
-# Your Awesome Tech Collection
+# Hi, I'm Sampath Penumala 👋
 
-> A curated collection of 500+ GitHub repositories you've starred, organized and presented in a clean, modern interface.
+Electrical Engineering student · Android modder · AI/LLM tinkerer · builder of small useful tools.
 
-## Overview
+- 🔧 Deep into **Android customization** — custom ROMs, KernelSU, bootloader/recovery work, MTK flashing
+- 🤖 Exploring **AI & LLM tooling** — agents, local models, automation
+- ⚡ Background in **Electrical Engineering** — embedded systems, IoT, power systems
+- 🛠️ Comfortable with **Python**, **Windows internals**, and scripting everything I do more than twice
 
-Dive into carefully categorized repositories across different tech domains. Each category showcases projects that align with your interests and expertise.
+## 🚀 Projects
 
-## Featured Categories
+| Project | What it does |
+|---|---|
+| [rom-search](https://github.com/Sampath2417k/rom-search) | Search custom ROMs for any phone across XDA, Reddit, Telegram & Google |
+| [PassForge](https://github.com/Sampath2417k/PassForge) | Secure password generator CLI built on Python's `secrets` module |
+| [Expense-tracker-v2](https://github.com/Sampath2417k/Expense-tracker-v2) | Redesigned & expanded expense tracking app |
+| [github-stars](https://github.com/Sampath2417k/github-stars) | Categorized showcase of my starred repositories |
 
-### Android & Mobile Modding (278 repos)
-Your passion for Android systems shines through with extensive work on custom ROMs, rooting, and system-level customization.
+## 📊 GitHub Stats
 
-#### Key Areas:
-- **Custom ROMs & KernelSU**: Projects for Android system modification
-- **Bootloader & Recovery**: Tools for device unlocking and custom recoveries
-- **Smart Grids & Power Systems**: Electrical engineering projects
-- **Embedded Systems**: IoT and low-level hardware projects
+![Sampath's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sampath2417k&show_icons=true&theme=tokyonight)
 
-### AI & LLM Tools (58 repos)
-Projects focused on artificial intelligence, machine learning, and language models.
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sampath2417k&layout=compact&theme=tokyonight)
 
-### Windows & Productivity (39 repos)
-Windows system tools, launchers, and productivity enhancers.
+## 📫 Reach me
 
-### Development & Programming (33 repos)
-Core development tools, frameworks, and programming resources.
-
-### Other Explorations (80 repos)
-Diverse projects that don't fit neatly into the main categories but represent your curiosity-driven learning.
-
-## Why This Collection Matters
-
-This organized repository showcase reflects your technical journey — from Electrical Engineering student to Android Modding expert, AI enthusiast, and open-source contributor. Each starred project represents hours of learning, experimentation, and skill development.
-
-## Get Involved
-
-1. **Explore the Projects**: Click on any category to discover specific repositories
-2. **Connect**: Many of these projects have corresponding GitHub accounts or contact information
-3. **Learn**: Read the project descriptions to understand the technologies and concepts involved
-
----
-
-*<small>Generated on December 19, 2026</small>*
+- GitHub: [@Sampath2417k](https://github.com/Sampath2417k)
+- LinkedIn: [penumalsampathkumar](https://www.linkedin.com/in/penumalsampathkumar)
