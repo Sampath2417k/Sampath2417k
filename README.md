@@ -40,9 +40,9 @@ Electrical & Electronics Engineering student in my final year, passionate about 
 
 ## 📊 GitHub Stats
 
-![Sampath's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sampath2417k&show_icons=true&theme=tokyonight&count_private=false&include_all_commits=true)
+![Sampath's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sampath2417k&show_icons=true&theme=tokyonight&include_all_commits=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sampath2417k&layout=compact&theme=tokyonight&hide_html=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sampath2417k&layout=compact&theme=tokyonight)
 
 ---
 
