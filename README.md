@@ -1,28 +1,68 @@
-# Hi, I'm Sampath Penumala 👋
+# PENUMALA SAMPATH KUMAR
+### 4th Year Electrical & Electronics Engineering | May 2027 Graduation
+**Chalapati Institute of Engineering and Technology** 🎓
 
-Electrical Engineering student · Android modder · AI/LLM tinkerer · builder of small useful tools.
+---
 
-- 🔧 Deep into **Android customization** — custom ROMs, KernelSU, bootloader/recovery work, MTK flashing
-- 🤖 Exploring **AI & LLM tooling** — agents, local models, automation
-- ⚡ Background in **Electrical Engineering** — embedded systems, IoT, power systems
-- 🛠️ Comfortable with **Python**, **Windows internals**, and scripting everything I do more than twice
+## 👨‍💻 About Me
+
+Electrical & Electronics Engineering student in my final year, passionate about building practical solutions and expanding my technical horizons. I'm currently learning and exploring core electrical engineering domains, from fundamentals to emerging technologies. I believe in hands-on learning and continuously working on projects that bridge theory and practice.
+
+- 📍 Location: India
+- 🎓 4th Year EEE Student | Expected Graduation: May 2027
+- 💼 Eager to apply knowledge in real-world projects and internships
+- 🛠️ Comfortable with basic programming and always learning more
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming:** Basics of C, Python, Shell scripting (currently learning)
+**Simulation Tools:** Exposure to some tools, actively building foundational understanding
+**Hardware:** Eager to explore embedded systems and hardware platforms
+**Continuously Learning:** Always open to new tools, technologies, and domains
+
+*Skill development is a journey — I'm building fundamentals every day.*
+
+---
 
 ## 🚀 Projects
 
-| Project | What it does |
-|---|---|
-| [rom-search](https://github.com/Sampath2417k/rom-search) | Search custom ROMs for any phone across XDA, Reddit, Telegram & Google |
-| [PassForge](https://github.com/Sampath2417k/PassForge) | Secure password generator CLI built on Python's `secrets` module |
-| [Expense-tracker-v2](https://github.com/Sampath2417k/Expense-tracker-v2) | Redesigned & expanded expense tracking app |
-| [github-stars](https://github.com/Sampath2417k/github-stars) | Categorized showcase of my starred repositories |
+### Hackathon Participant
+- **Participated in 2 hackathons** with results now published
+- **Currently documenting** project work and preparing GitHub repositories
+- **Focus:** Applying electrical engineering fundamentals to solve real problems
+- **Status:** Documentation in progress, repositories coming soon
+
+*I'm actively working on organizing my project portfolio and will update this section as repositories become public.*
+
+---
 
 ## 📊 GitHub Stats
 
-![Sampath's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sampath2417k&show_icons=true&theme=tokyonight)
+![Sampath's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sampath2417k&show_icons=true&theme=tokyonight&count_private=false&include_all_commits=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sampath2417k&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sampath2417k&layout=compact&theme=tokyonight&hide_html=true)
 
-## 📫 Reach me
+---
 
-- GitHub: [@Sampath2417k](https://github.com/Sampath2417k)
-- LinkedIn: [penumalsampathkumar](https://www.linkedin.com/in/penumalsampathkumar)
+## 📫 Connect With Me
+
+- **Email:** sampath2417k@gmail.com
+- **LinkedIn:** [penumalsampathkumar](https://www.linkedin.com/in/penumalsampathkumar)
+- **GitHub:** [@Sampath2417k](https://github.com/Sampath2417k)
+
+---
+
+## 💡 Current Focus
+
+- Completing project documentation from hackathons
+- Building a strong portfolio website
+- Deepening electrical engineering fundamentals
+- Exploring internship opportunities
+- Continuously learning and building
+
+*Feel free to reach out if you'd like to collaborate or discuss electrical engineering topics!*
+
+---
+*Generated on December 2026 | Always learning, building, and improving*
